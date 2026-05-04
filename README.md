@@ -1,11 +1,21 @@
-<div align="center">
+# TELUS Billing Manager
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A full-stack application for managing Detailed Billing Reports (DBR), partners, and customer billing data.
 
-  <h1>Built with AI Studio</h2>
+## Project Structure
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- `/src`: Frontend React application.
+- `/server`: Backend Express server.
+- `/database.sqlite`: SQLite database file.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Development
 
-</div>
+1. Install dependencies: `npm install`
+2. Run development server: `npm run dev`
+
+## API
+
+- `/api/partners`: Partner management.
+- `/api/customers`: Customer management.
+- `/api/dbr`: DBR entry management.
+- `/api/chat`: AI-powered chat assistant.

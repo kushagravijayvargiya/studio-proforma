@@ -1,0 +1,2 @@
+month,year,fg_sow_po,period_month,csv_year,invoice_number,customer_name,description,part_sku,qty,unit_price,total,notes,approval_date,mat,car,legal_name,service_level,line_item_description,qty_2,telus_unit_price,telus_total,wbs_code
+01,2026,PO12345,January,2026,INV-001,Customer Name,Description,SKU123,10,50.00,500.00,Notes,2026-01-15,MAT1,CAR1,Legal Name,Service Level,Line Item Description,10,45.00,450.00,WBS123

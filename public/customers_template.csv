@@ -1,0 +1,2 @@
+cfn,legal_name,address,postal_code,country,email,hardcopy,partners,wbs,wbs_otc
+CFN001,Customer Legal Name,123 Main St,V5K 1A1,Canada,contact@customer.com,Yes,Partner A,WBS001,WBSOTC001
